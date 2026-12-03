@@ -1,0 +1,3 @@
+// Test: invalid syntax (missing closing parenthesis)
+let x = 10;
+say(x + 5;

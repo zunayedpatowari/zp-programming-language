@@ -1,0 +1,6 @@
+{
+  "name": "ZP",
+  "description": "ZP — The Programming Language (v0.1.0). Native C11 interpreted programming language with CLI runner, automated Python test suite, and live IDE workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

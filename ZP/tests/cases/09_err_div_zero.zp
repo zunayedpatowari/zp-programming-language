@@ -1,0 +1,4 @@
+// Test: division by zero runtime error
+let numerator = 100;
+let denom = 5 - 5;
+say(numerator / denom);

@@ -1,0 +1,6 @@
+// Functions in ZP
+function greet(name) {
+    say("Hello " + name);
+}
+
+greet("Zunayed");

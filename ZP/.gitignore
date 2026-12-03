@@ -1,0 +1,7 @@
+build/
+*.o
+*.exe
+zp
+__pycache__/
+*.pyc
+.DS_Store

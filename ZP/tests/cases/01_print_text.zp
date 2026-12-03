@@ -1,0 +1,4 @@
+// Test: printing text and escape sequences
+say("Hello, ZP!");
+say("Line 1\tTabbed");
+say("Quoted \"text\" and \\backslash");

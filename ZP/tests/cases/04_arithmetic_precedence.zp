@@ -1,0 +1,15 @@
+// Test: arithmetic, precedence, and parentheses
+say(10 + 5);
+say(10 - 3);
+say(6 * 7);
+say(20 / 4);
+say(17 % 5);
+
+// Precedence: multiplication/division before addition/subtraction
+say(2 + 3 * 4);
+say(20 - 12 / 3);
+
+// Parentheses override precedence
+say((2 + 3) * 4);
+say((20 - 12) / 4);
+say(-(5 + 3) * 2);

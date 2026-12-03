@@ -1,0 +1,4 @@
+// Repeat loops in ZP
+repeat 5 {
+    say("Hello from ZP!");
+}

@@ -1,0 +1,23 @@
+{
+  "name": "ZP — The Programming Language",
+  "short_name": "ZP",
+  "description": "ZP v0.1.0 — Your Logic. Your Language. Native C11 interpreted programming language and IDE.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11151B",
+  "theme_color": "#071D35",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

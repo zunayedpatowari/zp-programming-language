@@ -1,0 +1,8 @@
+// Conditional statements in ZP
+let age = 18;
+
+if age >= 18 {
+    say("Adult");
+} else {
+    say("Minor");
+}

@@ -1,0 +1,9 @@
+// Variables and arithmetic in ZP
+let name = "Zunayed";
+let age = 13;
+say(name);
+say(age);
+
+let a = 20;
+let b = 30;
+say(a + b);

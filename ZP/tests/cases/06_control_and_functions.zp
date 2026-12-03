@@ -1,0 +1,23 @@
+// Test: conditions, comparisons, logical operators, and recursion
+function fact(n) {
+    if n <= 1 {
+        return 1;
+    }
+    return n * fact(n - 1);
+}
+
+let score = 85;
+if score >= 90 {
+    say("A");
+} else if score >= 80 and not false {
+    say("B");
+} else {
+    say("C");
+}
+
+let total = 0;
+repeat 4 {
+    total = total + 10;
+}
+say(total);
+say(fact(5));

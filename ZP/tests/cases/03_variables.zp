@@ -1,0 +1,8 @@
+// Test: variable declarations and reassignment
+let language = "ZP";
+let version = 1;
+say(language);
+say(version);
+
+version = 2;
+say(version);

@@ -1,0 +1,3 @@
+// Test: undefined variable runtime error
+let a = 10;
+say(username);

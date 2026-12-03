@@ -1,0 +1,6 @@
+// Test: printing numbers
+say(0);
+say(42);
+say(-17);
+say(3.14);
+say(-0.5);

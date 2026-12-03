@@ -1,0 +1,5 @@
+/* Multi-line comment
+   spanning multiple lines */
+let x = 10; // Inline comment
+let y = /* mid-line comment */ 25;
+say(x + y);
